@@ -9,7 +9,7 @@ ARG TARGETARCH
 # renovate: datasource=github-releases depName=errata-ai/vale
 ENV VALE_VERSION=3.31.0
 # renovate: datasource=github-releases depName=errata-ai/Microsoft
-ENV MS_STYLE_VERSION=0.15.2
+ENV MS_STYLE_VERSION=0.15.3
 # renovate: datasource=github-releases depName=testthedocs/Openly
 ENV OPENLY_STYLE_VERSION=0.4.6
 
