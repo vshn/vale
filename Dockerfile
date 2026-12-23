@@ -7,7 +7,7 @@ FROM --platform=$BUILDPLATFORM docker.io/library/alpine:3.25.1 AS builder
 ARG TARGETARCH
 
 # renovate: datasource=github-releases depName=errata-ai/vale
-ENV VALE_VERSION=3.32.0
+ENV VALE_VERSION=3.33.1
 # renovate: datasource=github-releases depName=errata-ai/Microsoft
 ENV MS_STYLE_VERSION=0.16.0
 # renovate: datasource=github-releases depName=testthedocs/Openly
